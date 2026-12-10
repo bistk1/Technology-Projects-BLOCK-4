@@ -1,3 +1,4 @@
+
 # Group Report — Industry Case Analysis
 
 > Fill in every section. Be precise, cite where relevant, and keep it concise.
@@ -11,7 +12,7 @@
 
 ## 1) Case Summary (≤150 words)
 - **Case title:**
-- AI Hiring System & Indirect Discrimination`
+   AI Hiring System & Indirect Discrimination
 - **One-sentence summary:**
    BrightHire Ltd. uses an AI-based recruitment system that unfairly disadvantages older applicants and candidates from certain universities because it learned from biased historical hiring data.
 - **Key context & facts (bullet points):**
@@ -78,25 +79,24 @@ Address:
 - What ethical tensions remain after legal compliance?  
 - Short- and long-term social consequences?
 
-  
 **Your analysis (8–12 bullet points):**
-* The Equality Act 2010 protects applicants from discrimination based on age and BrightHire must make sure their recruitment process does not indirectly discriminate against older applicants.
- * The model was trained on 10 years of recruitment data. Because prior hiring had preferred younger graduates of particular universities, the model replicated these trends.
- * Candidates will not necessarily understand the reasons for low scoring by the AI model and so concerns about transparency and accountability arise.
- * In the long run, reliance on such a system may decrease workforce diversity, harm company reputation and undermine public trust in AI.
- * Human review can lessen the possibility of unjust outcomes but it is important that the human reviewers of the system do not make the error of taking the AI's recommendation as being automatically the right choice.
- * Automation through AI is saving the recruiters' time, as the number of applicants had increased twofold with the change to remote working.
- * A recruitment criterion or method may lead to indirect discrimination where it is to the disadvantage of a person with a protected characteristic, and a criterion of objective justification is not met.
+- The Equality Act 2010 protects applicants from discrimination based on age and BrightHire must make sure their recruitment process does not indirectly discriminate against older applicants.
+- The model was trained on 10 years of recruitment data. Because prior hiring had preferred younger graduates of particular universities, the model replicated these trends.
+- Candidates will not necessarily understand the reasons for low scoring by the AI model and so concerns about transparency and accountability arise.
+- In the long run, reliance on such a system may decrease workforce diversity, harm company reputation and undermine public trust in AI.
+- Human review can lessen the possibility of unjust outcomes but it is important that the human reviewers of the system do not make the error of taking the AI's recommendation as being automatically the right choice.
+- Automation through AI is saving the recruiters' time, as the number of applicants had increased twofold with the change to remote working.
+- A recruitment criterion or method may lead to indirect discrimination where it is to the disadvantage of a person with a protected characteristic, and a criterion of objective justification is not met.
+- In the short term, using AI can improve recruitment speed and reduce recruiters' workload. However, if the system continues to produce biased results, BrightHire could face legal challenges, complaints and reputational damage in the long term.
+- Even if direct age-related information is removed, proxy factors such as graduation dates, career gaps and previous job history may still disadvantage older applicants and career changers. This creates an ethical issue because removing obvious bias does not automatically make the system fair.
 
 ## 6) Recommendation (4–6 bullets)
 Each bullet should name the issue and the action, with brief justification.
 
-- **R1 —** Implementation of proper laws and justification 
-- **R2 —**  Brighthire should use  diverse and modern recruitment data
-- **R3 —** Not fully trusting on AI for selection i.e human preview should be done
-- **R4 —** Brighthire should focus on skill based recruitment 
-- *(optional)* **R5 —** 
-- *(optional)* **R6 —** 
+- **R1 — Legal compliance:** BrightHire should review its recruitment system against the Equality Act 2010 and UK GDPR requirements. This will help reduce discrimination risks and ensure applicants' personal data is handled properly.
+- **R2 — Biased training data:** BrightHire should use more diverse and up-to-date recruitment data to train the AI system. This can reduce the influence of historical hiring bias.
+- **R3 — Human oversight:** BrightHire should not fully rely on AI for candidate selection. Human recruiters should review AI recommendations before making final decisions to reduce unfair outcomes.
+- **R4 — Skills-based recruitment:** BrightHire should focus on candidates' actual skills, qualifications and relevant experience rather than university background or age-related patterns. This will give career changers and applicants from different backgrounds a fairer opportunity.
 
 ## 7) Implementation Notes (optional, ≤120 words)
 - Risks, mitigations, and any monitoring/assurance you propose.
@@ -110,3 +110,12 @@ Our group worked together by sharing research, discussing the ethical issues and
 
 ### References
 
+1. UK Government (2010). *Equality Act 2010, Section 19: Indirect Discrimination*. Available at: https://www.legislation.gov.uk/ukpga/2010/15/section/19
+
+2. Information Commissioner's Office (ICO) (n.d.). *UK GDPR Guidance and Resources*. Available at: https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/
+
+3. Association for Computing Machinery (ACM) (2018). *ACM Code of Ethics and Professional Conduct*, Principle 1.4: Be Fair and Take Action Not to Discriminate. Available at: https://www.acm.org/code-of-ethics
+
+4. Dastin, J. (2018). *Amazon scraps secret AI recruiting tool that showed bias against women*. Reuters, 10 October. Available at: https://www.reuters.com/article/us-amazon-com-jobs-automation-insight/amazon-scraps-secret-ai-recruiting-tool-that-showed-bias-against-women-idUSKCN1MK08G
+
+5. UK Government (2024). *Responsible AI in Recruitment*. Available at: https://www.gov.uk/government/publications/responsible-ai-in-recruitment-guide/responsible-ai-in-recruitment
