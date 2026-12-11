@@ -49,9 +49,8 @@ Netflix does not operate large-scale first-party hyperscale data centres, relyin
 
 ## 4) Two concrete recommendations
 
-* **For Google (Data-centre operator):** Publish facility-level WUE alongside peak-day water withdrawal limits for every data centre operating in medium-to-high water-stress basins, and mandate closed-loop liquid or waterless cooling designs for all new AI cluster expansions breaking ground this year [2, 10]. Additionally, expand carbon-aware workload shifting across Google Cloud so batch compute customers can automatically pause or migrate non-urgent jobs during high-LB-intensity grid hours [1, 5].
-* **For Netflix (Digital platform):** Configure AWS batch-processing pipelines to default to carbon-aware temporal and spatial scheduling, ensuring heavy multi-bitrate video encoding and recommendation retraining run during low-carbon grid windows (<150 $\text{gCO}_2\text{e/kWh}$) in low-intensity regions [4, 5]. Pair this with adaptive bitrate caps on small mobile screens to trim unnecessary data transfer without perceptual QoE loss, and disclose cloud-allocated Scope 3 water metrics in its next ESG report [2, 13].
-
+* For Google (Data-centre operator): Google should publish water-usage efficiency figures and daily peak water limits for each individual data centre, particularly in dry regions facing water stress. For all new artificial intelligence facilities breaking ground this year, the company should mandate closed-loop or air-cooled systems instead of evaporative water towers so summer heatwaves do not strain local municipal water supplies. Additionally, Google Cloud should offer discounted pricing that encourages customers to automatically schedule non-urgent computing tasks during hours when the local power grid is cleanest.
+* For Netflix (Digital platform): Netflix should configure its cloud processing systems to automatically run delay-tolerant tasks—such as preparing video files for different screen sizes and updating recommendation models—in low-carbon regions and during sunny or windy hours when grid emissions are lowest. Alongside this, Netflix should cap ultra-high-definition video bitrates on small mobile screens to reduce unnecessary data transfer without any noticeable drop in picture quality, and begin reporting estimated indirect water usage from its cloud providers.
 ---
 
 ## References
@@ -71,15 +70,3 @@ Netflix does not operate large-scale first-party hyperscale data centres, relyin
 13. Netflix Newsroom (2023). *Energy Efficiency in Streaming: Innovation Reaping Rewards*. [https://about.netflix.com/news/energy-efficiency-in-streaming](https://about.netflix.com/news/energy-efficiency-in-streaming)
 
 ---
-
-## Appendix
-
-### Data extraction notes
-* **Google figures:** Extracted from Google’s *2026 Environmental Report* (covering FY2025 operational data) [1] and verified against third-party breakdowns of its Scope 2 dual-reporting tables [7, 8] and water consumption disclosures [2]. The location-based to market-based ratio ($15,148,700 / 2,815,000 \approx 5.38\text{x}$) is computed directly from disclosed Scope 2 totals [8].
-* **Netflix figures:** Extracted from Netflix’s *2024 ESG Report* (covering FY2024 audited GHG inventories) [12] and *2025 ESG Report* (covering FY2025 targets, OED framework, and fuel avoidance) [3].
-
-### Glossary
-* **Location-based (LB):** A method of calculating Scope 2 electricity emissions using the average physical carbon intensity ($\text{gCO}_2\text{e/kWh}$) of the regional power grid where consumption occurs [5].
-* **Market-based (MB):** A method of calculating Scope 2 emissions that reflects the specific electricity contracts, PPAs, or Renewable Energy Certificates (RECs) purchased by an organization [5, 12].
-* **Water Usage Effectiveness (WUE):** A sustainability metric measuring annual site water usage (in liters) divided by total IT equipment energy consumption (in kWh) [2].
-* **Scope 1 / 2 / 3:** GHG Protocol categories covering direct on-site fuel/refrigerant emissions (Scope 1), indirect emissions from purchased electricity (Scope 2), and upstream/downstream value-chain emissions such as hardware manufacturing and construction (Scope 3) [1, 5].
